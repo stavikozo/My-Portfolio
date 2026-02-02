@@ -1,0 +1,77 @@
+{
+  "nav": [
+    {"label": "home", "href": "/", "icon": "Home"},
+    {"label": "Projekte", "href": "/projects", "icon": "Code"},
+    {"label": "Über Mich", "href": "/about", "icon": "SquareStar"}
+  ],
+  "buttons": {
+    "contact": "Kontaktiere mich",
+    "viewProject": "Projekte anzeigen",
+    "gallery": "Galerie öffnen",
+    "close": "Schließen",
+    "details": {
+      "text_1": "Weniger anzeigen",
+      "text_2": "Mehr anzeigen"
+    }
+  },
+  "about":
+    {
+      "title": "Über mich",
+      "intro": "Hi, ich bin Stavroula eine Entwicklerin mit Leidenschaft für Design und Code.\nIch bin neugierig, lernbereit und arbeite gerne mit neuen Technologien, um kreative und effiziente Lösungen zu entwickeln.\nVerantwortungsbewusstsein, Teamgeist und ein Auge fürs Detail zeichnen meine Arbeitsweise aus."
+    },
+    "hobbies":
+    {
+      "title": "Jenseits des Codes",
+      "intro": "Wenn ich nicht am Coden bin, findest du mich wahrscheinlich beim Reisen, beim Spielen von Videospielen, beim Erstellen digitaler Kunst oder beim Hören von Lo-Fi-Beats mit einem Kaffee."
+    },
+  "work":[
+    {
+      "title": "Mein Werdegang",
+      "company": "Kröpelin Projekt GmbH",
+      "intro": "Während meines Praktikums war ich sowohl in der Frontend als auch in der Backend Entwicklung im ILIAS-Lernmanagementsystem tätig. Mein Schwerpunkt lag auf der Umsetzung von UI-Konzepten, der Anpassung von Plugins und der Zusammenarbeit im Team zur Optimierung laufender Projekte.",
+      "tasks": [
+        "Erstellung und Anpassung von Skins mit LESS, CSS, HTML und Gulp",
+        "Entwicklung und Gestaltung von ILIAS-Inhalten auf Basis von Mockups",
+        "Umsetzung von Feinkonzepten und grundlegenden ILIAS-Konfigurationen für Kundenprojekte",
+        "Unterstützung bei Planung, Konzeption und Umsetzung von ILIAS-Plugins (z. B. FilterComponentPlugin)",
+        "Arbeit mit ILIAS Core, OOP (PHP), Git, PHPStorm, Docker, Linux und SQL",
+        "Verwendung von Planio (Ticketsystem)",
+        "Testing und Refactoring von KPG-Plugins"
+      ],
+      "date": "03/2024–10/2024"
+    },
+    {
+      "title": "Ausbildung",
+      "company": "Baumann Bildung und Qualifizierung",
+      "intro": "Umschulung zur IT-Fachinformatikerin – Anwendungsentwicklung.",
+      "date": "2023-2025"
+    }
+  ],
+  "notebook": {
+    "description": "Diese persönliche Produktivitäts-App wurde entwickelt, um den Alltag durch intelligente Organisation und nahtlose Zusammenarbeit zu vereinfachen.\nSie hilft mir, meinen Zeitplan zu verwalten, indem sie bevorstehende Termine verfolgt und E-Mail-Erinnerungen direkt aus der App sendet.\nIch kann Notizen machen oder Einkaufslisten auf der Grundlage eines vordefinierten Lebensmittelvorrats erstellen, was das Einkaufen effizienter und bewusster macht.\nDer integrierte Finanz-Tracker ermöglicht es mir, meine Ausgaben zu überwachen.\nUnd bei gemeinsamen Ausgaben kann ich mit meinem Partner zusammenarbeiten, um den Überblick über die Haushaltskosten zu behalten und unser Budget klar im Blick zu haben."
+  },
+  "menu": {
+    "description": "Ein benutzerdefiniertes WordPress-Widget, das in PHP entwickelt wurde, um die Seitennavigation und Interaktivität zu verbessern. Ein vertikales Menü-Widget für eine optimierte Seitenleisten-Navigation."
+  },
+  "cardSwiper": {
+    "description": "Ein benutzerdefiniertes WordPress-Widget, das in PHP entwickelt wurde, um die Seitennavigation und Interaktivität zu verbessern. Ein vertikales Karussell-Widget zum dynamischen und scrollbaren Präsentieren von Inhalten."
+  },
+  "tetris": {
+    "description": "Eine nostalgische browserbasierte Version von Tetris, entwickelt, um eines meiner Lieblingsspiele aus der Kindheit wieder aufleben zu lassen. Dieses Projekt half mir, Spielmechanik, Kollisionserkennung und DOM-Manipulation mit reinem JavaScript zu verstehen. Es war eine spielerische Möglichkeit, grundlegende Programmierkonzepte zu erkunden und gleichzeitig etwas Sinnvolles aus meiner Vergangenheit neu zu erschaffen."
+  },
+  "ilias": {
+    "description": "Konzipierung und Umsetzung eines individuellen Filter-Plugins für ILIAS LMS, um die Inhaltsfindung zu optimieren und die Nutzererfahrung zu verbessern. Realisiert mit PHP, OOP und ILIAS Core im Teamkontext"
+  },
+  "heroIntro":
+  {
+    "greeting1": "Hallo!",
+    "greeting": "Ich bin Stavroula.",
+    "tag": "//Full Stack Developer",
+    "intro": "Ich entwickle digitale Ideen, die Menschen verbinden und inspirieren!"
+  },
+  "hero": {
+    "intro_1": "Ich entwickle digitale Ideen,",
+    "intro_2": "die Menschen verbinden",
+    "intro_3": "und inspirieren!"
+  }
+}

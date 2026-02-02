@@ -1,0 +1,68 @@
+{
+  "nav": [
+    { "label": "Home", "href": "/", "icon": "Home" },
+    { "label": "Projects", "href": "/pages/projects", "icon": "Code" },
+    { "label": "About Me", "href": "/pages/contact", "icon": "SquareStar" }
+  ],
+  "buttons": {
+    "contact": " Let’s Connect",
+    "gallery": "Open Gallery",
+    "close": "Close",
+    "details": {
+        "text_1": "Show less",
+        "text_2": "Show more"
+    }
+  },
+  "about":
+  {
+    "title": "About Me",
+    "intro": "Hi, I'm Stavroula a front-end developer with a passion for design and clean code.\nI'm curious, eager to learn, and enjoy working with new technologies to create creative and efficient solutions.\nResponsibility, teamwork, and attention to detail define my approach to work."
+  },
+ "hobbies":{
+  "title": "Beyond the Code",
+  "intro": " When I’m not coding, you’ll probably find me exploring the world, playing video games,\ncreating digital art, or listening to lo-fi beats with a coffee."
+  },
+  "work":[
+     {
+      "title": "My Journey",
+      "company": "Kröpelin Projekt GmbH",
+       "intro": "During my internship, I contributed to both frontend and backend development within the ILIAS learning management system. My role involved implementing UI concepts, customizing plugins, and working closely with the team on project improvements.",
+       "tasks": [
+         "Created and customized skins using LESS, CSS, HTML, and Gulp",
+         "Developed and styled ILIAS content elements based on mockups",
+         "Implemented detailed configurations for client projects",
+         "Assisted in planning, concept development, and implementation of ILIAS plugins (e.g. FilterComponentPlugin)",
+         "Worked with ILIAS Core, OOP (PHP), Git, PHPStorm, Docker, Linux, and SQL",
+         "Handled issue tracking via Planio",
+         "Tested and refactored KPG plugins"
+       ],
+      "date": "03/2024–10/2024"
+    },
+    {
+      "title":"Study",
+      "company": "Baumann Bildung und Qualifizierung",
+      "intro":"Training to IT Specialist Application Development.",
+      "date": "2023-2025"
+    }
+  ],
+  "notebook": {
+    "description": "This personal productivity app is designed to simplify everyday life through smart organization and seamless collaboration.\nIt helps me manage my schedule by tracking upcoming appointments and sending email reminders directly from the app.\nI can jot down notes or create grocery lists based on a predefined food inventory, making shopping more efficient and intentional.\nThe built-in finance tracker allows me to monitor my spending.\nAnd when it comes to shared expenses, I can collaborate with my partner to keep track of household spending and maintain a clear overview of our budget."
+  },
+  "menu": {
+    "description": "A custom WordPress widget developed in PHP to enhance site navigation and interactivity. A vertical menu widget for streamlined sidebar navigation."
+  },
+  "cardSwiper": {
+    "description": "A custom WordPress widget developed in PHP to enhance site navigation and interactivity. A vertical carousel widget for showcasing content in a dynamic, scrollable format."
+  },
+  "tetris": {
+    "description": "A nostalgic browser-based version of Tetris, built to revisit one of my favorite childhood games. This project helped me understand game logic, collision detection, and DOM manipulation using vanilla JavaScript. It was a playful way to explore coding fundamentals while recreating something meaningful from my past."
+  },
+  "ilias": {
+    "description": "Designed and implemented a custom Filter Plugin for ILIAS LMS, streamlining content discovery and improving the user experience. Leveraged PHP, OOP, and ILIAS Core in a real-world team environment."
+  },
+  "hero": {
+    "intro_1": "Creator of digital ideas",
+    "intro_2": "that connect, solve and inspire!",
+    "intro_3": "solve and inspire!"
+  }
+}

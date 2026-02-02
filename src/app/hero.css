@@ -1,0 +1,262 @@
+.hero {
+    background: black;
+    background-size: 600% 600%;
+    animation: gradientShift 10s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0 50%; }
+}
+
+.typewriter-container {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    font-family: "Fira Code", monospace;
+}
+.typewriter-container .line {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 0;
+    border-right: 0.1em solid var(--cyan);
+    animation: type 3s steps(40, end) forwards;
+}
+
+@keyframes type {
+    from { width: 0; }
+    to { width: 100%; border-right: none; }
+}
+
+@keyframes blink {
+    0%, 100% { border-color: transparent; }
+    50% { border-color: var(--primary); }
+}
+.syntax-highlighter span:empty {
+    display: none;
+}
+
+.stars-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(white 2px, transparent 2px);
+    background-size: 4px 4px;
+    opacity: 0.10;
+    background-repeat: repeat;
+}
+.stars-bg-dark {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(#243c5a 2px, transparent 2px);
+    background-size: 4px 4px;
+    opacity: 0.10;
+    background-repeat: repeat;
+}
+.dots-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: radial-gradient(var(--cyan) 3px, transparent 2px);
+    background-repeat: repeat;
+    background-size: 60px 60px;
+    opacity: 0.05;
+    animation: moveDots 30s linear infinite;
+}
+
+@keyframes moveDots {
+    from
+    { background-position: 0 0; }
+    to
+    { background-position: 600px 600px; }
+}
+.floating-particles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.particle {
+    position: absolute;
+    font-family: var(--font-code);
+    font-size: 1.5rem;
+    color: var(--primary);
+    opacity: 0.1;
+    animation: float 15s infinite ease-in-out;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10%, 90% {
+        opacity: 0.1;
+    }
+    50% {
+        transform: translateY(-100px) rotate(180deg);
+        opacity: 0.2;
+    }
+}
+
+.hero-content {
+    z-index: 1;
+    padding: 20px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    transform-style: preserve-3d;
+    transition: box-shadow 0.2s ease;
+    width: 80%;
+}
+.floating-badge {
+    position: relative;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 16rem;
+    color: var(--text-primary);
+    font-weight: 600;
+    box-shadow: var(--shadow-md);
+    animation: floatBadge 3s ease-in-out infinite;
+    transition: all var(--transition);
+}
+.floating-badge {
+    transition: all var(--transition-smooth);
+}
+.floating-badge:hover {
+    transform: translateY(-3px) scale(1.03);
+    border-color: var(--primary);
+    box-shadow: 0 5px 20px rgba(192,132,252,0.25);
+}
+.badge-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+.badge-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap:1rem;
+}
+.badge-libs {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    font-weight: 400;
+    line-height: 1.4;
+}
+.badge-1 {
+    top: 10%;
+    right: 10%;
+    animation-delay: 0s;
+}
+.badge-2 {
+    bottom: 30%;
+    right: -15%;
+    animation-delay: 1s;
+}
+.badge-3 {
+    top: 50%;
+    left: -25%;
+    animation-delay: 2s;
+}
+.badge-4 {
+    top: 70%;
+    left: 25%;
+    animation-delay: 3s;
+}
+@keyframes floatBadge {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@media (max-width: 768px) {
+    .badge-1 {
+        top: 20%;
+        animation-delay: 0s;
+    }
+    .badge-2 {
+        bottom: 35%;
+        animation-delay: 1s;
+    }
+    .badge-3 {
+        top: 45%;
+        animation-delay: 2s;
+    }
+    .badge-4 {
+        top: 55%;
+        animation-delay: 3s;
+    }
+    .floating-badge {
+        position: relative;
+        gap: 1rem;
+    }
+    @keyframes floatBadge {
+        0%, 100% {
+            transform: translateX(0);
+        }
+        50% {
+            transform: translateX(-20px);
+        }
+    }
+
+
+    .hero-content {
+        z-index: 1;
+        padding: 2px;
+        border-radius: 16px;
+        background: rgba(255, 255, 255, 0.1);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        transform-style: preserve-3d;
+        transition: box-shadow 0.2s ease;
+        width: 100%;
+    }
+}
+/*
+@media (max-width: 768px) {
+    .floating-badge {
+        position: relative;
+        gap: 1rem;
+    }
+    @keyframes floatBadge {
+        0%, 100% {
+            transform: translateX(0);
+        }
+        50% {
+            transform: translateX(-20px);
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .typewriter-container  {
+        margin-top: 150px;
+    }
+    .hero-content {
+        z-index: 1;
+        padding: 0 14px 0 14px;
+        border-radius: 16px;
+        background: rgba(255, 255, 255, 0.1);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        transform-style: preserve-3d;
+        transition: box-shadow 0.2s ease;
+        width: 95%;
+    }
+
+}*/

@@ -1,0 +1,119 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  /* =========================
+     BRAND / ACCENT COLORS
+     ========================= */
+  --primary: rgb(16, 185, 129);        /* emerald-500 */
+  --secondary: rgb(5, 150, 105);       /* emerald-600 */
+  --accent: rgb(34, 211, 238);         /* cyan-400 */
+  --accent-soft: rgba(34, 211, 238, 0.15);
+  --cyan: #67e8f9;
+  --color-regal-blue: #243c5a;
+
+  /* =========================
+     BACKGROUNDS
+     ========================= */
+  --bg: rgb(249, 250, 251);            /* gray-50 */
+  --bg-card: rgb(255, 255, 255);
+  --bg-hover: rgb(243, 244, 246);      /* gray-100 */
+
+  /* =========================
+     BORDERS
+     ========================= */
+  --border: rgb(229, 231, 235);        /* gray-200 */
+  --border-accent: rgb(16, 185, 129);
+
+  /* =========================
+     TEXT COLORS
+     ========================= */
+  --text-primary: rgb(17, 24, 39);     /* gray-900 */
+  --text-secondary: rgb(55, 65, 81);   /* gray-700 */
+  --text-muted: rgb(107, 114, 128);    /* gray-500 */
+
+  /* =========================
+     GRADIENTS
+     ========================= */
+  --gradient-1: linear-gradient(135deg, rgb(16, 185, 129) 0%, rgb(34, 211, 238) 100%);
+  --gradient-6: linear-gradient(130deg, rgb(34, 211, 238) 0%, rgb(16, 185, 129) 100%);
+  --gradient-2: linear-gradient(135deg, #67e8f9 0%, #a78bfa 50%, #fbbf24 100%);
+  --gradient-3: linear-gradient(135deg, #86efac 0%, #67e8f9 100%);
+  --gradient-4: linear-gradient(135deg, #c084fc 0%, #a78bfa 50%, #67e8f9 100%);
+  --gradient-5: linear-gradient(130deg, #67e8f9  0%, #a78bfa 50%, #c084fc 100%);
+  --gradient-7-dark: linear-gradient(135deg, #0e7490 0%, #6d28d9 50%, #b45309 100%);
+
+  /* =========================
+     SHADOWS
+     ========================= */
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+
+  /* =========================
+     TRANSITIONS / FONTS
+     ========================= */
+  --transition-fast: 0.15s ease-out;
+  --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: all 0.25s ease;
+
+  --font-primary: 'Montserrat', system-ui, sans-serif;
+  --font-code: 'Fira Code', system-ui, monospace;
+}
+
+[data-theme="dark"] {
+  --bg: rgb(15, 23, 42);          /* slate-900 */
+  --bg-card: rgb(30, 41, 59);     /* slate-800 */
+  --bg-hover: rgb(51, 65, 85);    /* slate-700 */
+
+  --text-primary: rgb(241, 245, 249);
+  --text-secondary: rgb(203, 213, 225);
+  --text-muted: rgb(148, 163, 184);
+
+  --border: rgb(51, 65, 85);
+
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.2);
+  --shadow-md: 0 10px 20px rgba(0,0,0,0.35);
+}
+@theme inline {
+  --color-background: var(--background);
+  --color-nav: var(--nav);
+  --color-foreground: var(--foreground);
+  --color-foreground-dark: var(--foreground-dark);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-accent-dark: var(--accent-dark);
+  --color-border: var(--border);
+  --color-border-dark: var(--border-dark);
+}
+
+body {
+  background: var(--bg);
+  /*
+  font-family: var(--font-montserrat);
+  */
+}
+.theme-toggle {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  padding: 0.5rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+.theme-toggle:hover {
+  background: var(--bg-hover);
+}
+
+
+/*
+body {
+  background-color: var(--background);
+  font-family: var(--font-montserrat);
+}
+*/
+
